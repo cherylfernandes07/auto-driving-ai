@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "butterbase": {
+      "url": "https://api.butterbase.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer bb_sk_30e6b7325f4a72b6f6f7940b260d0a126a3726bb"
+      }
+    }
+  }
+}
