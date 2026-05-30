@@ -1,5 +1,18 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Requirements
+
+- Node.js >= 20.9.0
+- EVEROS_BASE_URL set to your EverOS API base (for example, `https://api.evermind.ai`)
+- EVEROS_API_KEY set to your EverOS API key
+
+Example:
+
+```bash
+export EVEROS_BASE_URL="https://api.evermind.ai"
+export EVEROS_API_KEY="your_api_key"
+```
+
 ## Getting Started
 
 First, run the development server:
@@ -15,6 +28,12 @@ bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## Memory API Flow
+
+- `POST /api/memories`: stores messages to EverOS and triggers flush.
+- `GET /api/search?query=...&userId=...`: searches EverOS memories (`hybrid`, top 5).
+- Form submissions from the home page target `/api/search`.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 

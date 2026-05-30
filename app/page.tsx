@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Form from "next/form";
+import ChatWindow from "./api/memories/search/chat-window";
 
 export default function Home() {
   return (
@@ -35,19 +36,9 @@ export default function Home() {
             center.
           </p>
           
-          <Form action="/api/search" className="flex w-full max-w-sm flex-col gap-3">
-            <input
-              name="query"
-              placeholder="Type something..."
-              className="h-10 rounded-md border border-zinc-300 px-3 text-sm focus:outline-none focus:ring-2 focus:ring-zinc-500 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-50"
-            />
-            <button
-              type="submit"
-              className="flex h-10 items-center justify-center rounded-md bg-zinc-900 px-4 text-sm font-medium text-white transition-colors hover:bg-zinc-700 dark:bg-zinc-50 dark:text-black dark:hover:bg-zinc-200"
-            >
-              Submit GET Request
-            </button>
-          </Form>
+          <div className="w-full max-w-xl">
+            <ChatWindow userId="user_alice_123" />
+          </div>
         </div>
         <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
           <a
